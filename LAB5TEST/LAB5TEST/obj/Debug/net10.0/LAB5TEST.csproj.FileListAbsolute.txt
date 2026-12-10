@@ -1,0 +1,7 @@
+C:\Users\User\source\repos\LAB5TEST\LAB5TEST\obj\Debug\net10.0\LAB5TEST.csproj.AssemblyReference.cache
+C:\Users\User\source\repos\LAB5TEST\LAB5TEST\obj\Debug\net10.0\LAB5TEST.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\User\source\repos\LAB5TEST\LAB5TEST\obj\Debug\net10.0\LAB5TEST.gentestingplatformentrypointinputcache.cache
+C:\Users\User\source\repos\LAB5TEST\LAB5TEST\obj\Debug\net10.0\LAB5TEST.genautoregisteredextensionsinputcache.cache
+C:\Users\User\source\repos\LAB5TEST\LAB5TEST\obj\Debug\net10.0\LAB5TEST.AssemblyInfoInputs.cache
+C:\Users\User\source\repos\LAB5TEST\LAB5TEST\obj\Debug\net10.0\LAB5TEST.AssemblyInfo.cs
+C:\Users\User\source\repos\LAB5TEST\LAB5TEST\obj\Debug\net10.0\LAB5TEST.csproj.CoreCompileInputs.cache
